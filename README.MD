@@ -6,20 +6,53 @@ metadata, descriptions, and archived snapshot dates from 2005 to 2025.
 
 ## What It Does
 
-- Retrieves archived IMDb Top 250 pages through Tor
-- Parses movie ranks, titles, ratings, vote counts, and IMDb IDs
-- Downloads archived title descriptions and ratings
-- Combines snapshots into CSV datasets
-- Joins descriptions with ranking and ratings data
-- Provides exploratory analysis in `EDA.ipynb`
+1. Retrieves archived IMDb Top 250 pages through Tor
+2. Parses movie ranks, titles, ratings, vote counts, and IMDb IDs
+3. Downloads archived title descriptions and ratings
+4. Combines snapshots into CSV datasets
+5. Joins descriptions with ranking and ratings data
+6. Provides exploratory analysis in `imdb_stay_leave_risers_fallers.ipynb` and `imdb_genres_analysis.ipynb`
 
-## Repository Contents
+# Repository Content
 
-- `*_top_250/` - archived HTML snapshots and parsed CSV files
+We have few categories of files, such as for `parsing`, `processing`, `visualization`, and just `static data`.
+
+### Scrapers
+- `scraper.ipynb` - scrapes archived Top 250 pages
+- `scrape_imdb_descriptions.ipynb` - scrapes IMDb descriptions
+- `imdb_ratings_scraper.ipynb` - collects IMDb rating responses
+
+### Scraped Data Parsing And Processing From HTML
+- `parse_top250_html.py` - parses Top 250 HTML snapshots and creates merged ranking data
+- `parse_imdb_ratings.ipynb` - parses and processes collected rating data
+- `parse_imdb_descriptions.ipynb` - parses and processes collected movie descriptions
+- `join_movie_descriptions.py` - joins descriptions into the merged datasets
+
+### Scraped Data
+- `2005_top_250/` through `2025_top_250/` - scraped Top 250 HTML
+- `descriptions/` - movie description htmls
+- `ratings/` - rating htmls
+
+### Processed Data
 - `imdb_top_250_merged.csv` - all ranking snapshots combined
-- `imdb_ratings.csv` and `imdb_descriptions.csv` - movie-level data
+- `imdb_ratings.csv` - movie-level ratings data
+- `imdb_descriptions.csv` - movie-level description data
 - `imdb_ratings_with_descriptions.csv` - ratings joined with descriptions
 - `imdb_top_250_with_descriptions.csv` - rankings joined with descriptions
-- `parse_top250_html.py` - parses and merges Top 250 HTML snapshots
-- `join_movie_descriptions.py` - joins descriptions into the merged datasets
-- `EDA.ipynb` - exploratory data analysis
+
+### Operational Data For Scraping
+- `imdb_ids_with_titles.csv` - IMDb IDs mapped to movie titles
+- `ratings_capture_dates.csv` - dates associated with captured ratings
+
+### Analysis
+- `data_overview.ipynb` - initial data overview and analysis
+- `imdb_genres_analysis.ipynb` - genre-based analysis
+- `imdb_stay_leave_risers_fallers.ipynb` - analysis of movies entering, leaving, rising, and falling in the rankings
+- `Code_Racing_BarChart.ipynb` - racing bar chart visualization of ranking changes
+- `posters/` - downloaded poster images for bar charts
+
+
+
+## Authors:
+
+AUA students Artem Akopian and Suren Poghosyan

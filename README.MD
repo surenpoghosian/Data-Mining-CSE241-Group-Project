@@ -53,6 +53,6 @@ We have few categories of files, such as for `parsing`, `processing`, `visualiza
 
 
 
-## Authors:
+## Group Project by:
 
 AUA students Artem Akopian and Suren Poghosyan

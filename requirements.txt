@@ -1,0 +1,14 @@
+beautifulsoup4
+imageio-ffmpeg
+ipython
+ipykernel
+matplotlib
+numpy
+pandas
+Pillow
+plotly
+requests
+scikit-learn
+scipy
+seaborn
+selenium

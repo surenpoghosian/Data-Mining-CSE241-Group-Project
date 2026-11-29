@@ -4,6 +4,9 @@ This project collects and analyzes historical IMDb Top 250 movie data.
 It builds a dataset of rankings, ratings, vote counts, movie
 metadata, descriptions, and archived snapshot dates from 2005 to 2025.
 
+https://github.com/user-attachments/assets/54b0bf68-e77b-4242-b689-a4bf1cd5a848
+
+
 ## What It Does
 
 1. Retrieves archived IMDb Top 250 pages through Tor

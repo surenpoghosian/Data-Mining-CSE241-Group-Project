@@ -59,3 +59,5 @@ We have few categories of files, such as for `parsing`, `processing`, `visualiza
 ## Group Project by:
 
 AUA students Artem Akopian and Suren Poghosyan
+
+The data gathered and the analysis are for educational purposes only. We are not responsible for abusive usage of this content.
